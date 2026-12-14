@@ -906,3 +906,36 @@ img {
     gap: 10px;
   }
 }
+/* SECTION BACKGROUND ALTERNATION */
+
+#home {
+  background-color: #0f172a;
+}
+
+#about {
+  background-color: #0f172a;
+}
+
+#skills {
+  background-color: #1e293b;
+}
+
+#projects {
+  background-color: #0f172a;
+}
+
+#experience {
+  background-color: #1e293b;
+}
+
+#education {
+  background-color: #0f172a;
+}
+
+#certifications {
+  background-color: #1e293b;
+}
+
+#contact {
+  background-color: #0f172a;
+}
