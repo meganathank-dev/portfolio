@@ -134,7 +134,7 @@ function HomePage() {
           </motion.div>
         </div>
         <motion.div className="hero-portrait-wrap" initial={{ opacity: 0, scale: 0.92, rotate: 2 }} animate={{ opacity: 1, scale: 1, rotate: 0 }} transition={{ duration: 1, delay: 1.18, ease }}>
-          <div className="portrait-frame"><img src="/images/profile.webp" alt="Portrait of Meganathan K" /><div className="portrait-overlay"><span>MK</span><small>BUILDING WITH INTENT</small></div></div>
+          <div className="portrait-frame"><img src="/images/profile.jpeg" alt="Portrait of Meganathan K" /><div className="portrait-overlay"><span>MK</span><small>BUILDING WITH INTENT</small></div></div>
           <div className="portrait-sticker"><span>DEVELOP</span><b>↗</b><span>DESIGN</span></div>
           <div className="portrait-caption"><span>01 — THE PERSON</span><span>SCROLL TO EXPLORE ↓</span></div>
         </motion.div>
